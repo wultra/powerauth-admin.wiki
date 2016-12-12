@@ -1,5 +1,3 @@
-# PowerAuth 2.0 Admin
-
 PowerAuth 2.0 Admin is a an web administration console for the [PowerAuth 2.0 Server](https://github.com/lime-company/lime-security-powerauth). It allows an easy application setup, an activation management and integration configurations.
 
 ## Deployment Tutorials
