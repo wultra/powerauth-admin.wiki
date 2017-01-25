@@ -44,7 +44,7 @@ uniqueMember: uid=admin,ou=people,dc=powerauth,dc=com
 
 This simple LDIF file defines an admin user called "admin" with password "admin" (under `com/powerauth` root). Of course, you may add as many users are you would like to and change the domain to any value that matches your organization.
 
-In this example, we store password in the plain-text to LDIF file. This is mostly OK in a real world scenarios - in most cases, only the organization super admins are allowed to access the files anyway. But of course, we recommend setting a custom password and use {SSHA256} or similar algorithm to compute a salted password hash to store the passwords more securely.
+In this example, we store password in the plain-text to LDIF file. This is mostly OK in a real world scenarios - in most cases, only the organization super admins are allowed to access the files anyway. But of course, we recommend setting a custom password and use `{SSHA256}` or similar algorithm to compute a salted password hash to store the passwords more securely.
 
 Now, you need to specify attributes that tell PowerAuth 2.0 Admin to look for the users at the right place:
 
