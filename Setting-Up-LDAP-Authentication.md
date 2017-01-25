@@ -48,7 +48,11 @@ In this example, we store password in the plain-text to LDIF file. This is mostl
 
 Now, you need to specify attributes that tell PowerAuth 2.0 Admin to look for the users at the right place:
 
-```
+```sh
+# Enable LDAP Authentication
+powerauth.admin.security.method=ldap
+
+# Set Properties
 powerauth.admin.security.ldap.userDNPatterns=uid={0},ou=people
 powerauth.admin.security.ldap.groupSearchBase=ou=groups
 powerauth.admin.security.ldap.root=dc=powerauth,dc=com
@@ -63,7 +67,11 @@ Now, simply restart the application server and when you attempt to visit the Pow
 
 In case you already have your own LDAP server and you would like to use it as an authentication provider for PowerAuth 2.0 Admin, you can configure all required properties. Namely, these properties are available for configuration:
 
-```
+```sh
+# Enable LDAP Authentication
+powerauth.admin.security.method=ldap
+
+# Set Properties
 powerauth.admin.security.ldap.userDNPatterns=
 powerauth.admin.security.ldap.userSearchBase=
 powerauth.admin.security.ldap.userSearchFilter=
