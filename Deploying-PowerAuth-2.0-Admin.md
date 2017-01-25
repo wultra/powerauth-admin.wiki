@@ -32,7 +32,7 @@ The default implementation of a PowerAuth 2.0 Admin has only one compulsory conf
 powerauth.service.url=http://localhost:8080/powerauth-java-server/soap
 ```
 
-## Setting Up Credentials
+## Setting Up SOAP Service Credentials
 
 _(optional)_ In case PowerAuth 2.0 Server uses a [restricted access flag in the server configuration](https://github.com/lime-company/lime-security-powerauth/wiki/Deploying-PowerAuth-2.0-Server#enabling-powerauth-20-server-security), you need to configure credentials for the PowerAuth 2.0 Admin so that it can connect to the SOAP service:
 
@@ -52,6 +52,12 @@ _(optional)_ While this is **strongly discouraged in production environment** (w
 ```bash
 powerauth.service.ssl.acceptInvalidSslCertificate=true
 ```
+
+## Configuring Admin User Authentication
+
+_(recommended)_ PowerAuth 2.0 Admin supports optional authentication using the LDAP protocol. This option is disabled by default, but we recommend setting up LDAP based authentication at least for the production environment. Read more about how to setup LDAP Authentication in a separate chapter.
+
+- [[Setting Up LDAP Authentication|Setting-Up-LDAP-Authentication]]
 
 ## Deploying PowerAuth 2.0 Admin
 
