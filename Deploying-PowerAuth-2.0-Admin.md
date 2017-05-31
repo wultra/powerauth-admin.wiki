@@ -1,20 +1,6 @@
 This chapter explains how to deploy PowerAuth 2.0 Admin.
 
-PowerAuth 2.0 Admin is a Java EE application (packaged as an executable WAR file) that you can use to work with the PowerAuth 2.0 Server services in a more visual way. Namely, PowerAuth 2.0 Admin provides a front-end user interface for following user scenarios:
-
-- Creating a new application
-- Creating a new application version
-- Overview of applications
-- Overview of application versions
-- Unsupporting / Supporting an application version
-- Creating a new activation for given user ID
-- Committing an unfinished activation with given ID
-- List of activations for given user ID
-- Blocking / Unblocking activation with given ID
-- Removing activation with given ID
-- Listing last signatures computed using given activation
-
-The PowerAuth 2.0 Admin may serve as a simple example application for the Internet banking integrators, since in essence, it performs the very same tasks.
+PowerAuth 2.0 Admin is a Java EE application (packaged as an executable WAR file) that you can use to work with the PowerAuth 2.0 Server services in a easy to use visual way. Also, PowerAuth 2.0 Admin project may serve as a simple example application for the Internet banking integrators, since in essence, it performs the very same tasks.
 
 **__Important note: Since PowerAuth 2.0 Admin is a very simple application with direct access to the PowerAuth 2.0 Server SOAP services, it must not be under any circumstances published publicly and must be constrained to the in-house closed infrastructure.__**
 
