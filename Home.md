@@ -2,7 +2,7 @@ PowerAuth 2.0 Admin is a an web administration console for the [PowerAuth 2.0 Se
 
 ## Deployment Tutorials
 
-- [[Deploying PowerAuth 2.0 Admin|Deploying PowerAuth 2.0 Admin]]
+- [[Deploying PowerAuth 2.0 Admin|Deploying-PowerAuth-Admin]]
 
 ## User Tutorials
 
