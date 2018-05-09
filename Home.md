@@ -3,7 +3,7 @@ layout: page
 title: PowerAuth Admin
 ---
 
-PowerAuth Admin is a an web administration console for the [PowerAuth Server](https://github.com/lime-company/lime-security-powerauth). It allows an easy application setup, an activation management and integration configurations.
+PowerAuth Admin is a an web administration console for the [PowerAuth Server](../powerauth-server). It allows an easy application setup, an activation management and integration configurations.
 
 ## Deployment Tutorials
 
