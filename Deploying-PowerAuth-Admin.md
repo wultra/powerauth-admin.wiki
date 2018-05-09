@@ -23,7 +23,7 @@ powerauth.service.url=http://localhost:8080/powerauth-java-server/soap
 
 ## Setting Up SOAP Service Credentials
 
-_(optional)_ In case PowerAuth 2.0 Server uses a [restricted access flag in the server configuration](https://github.com/lime-company/powerauth-server/Deploying-PowerAuth-Server#enabling-powerauth-20-server-security), you need to configure credentials for the PowerAuth 2.0 Admin so that it can connect to the SOAP service:
+_(optional)_ In case PowerAuth 2.0 Server uses a [restricted access flag in the server configuration](https://github.com/lime-company/powerauth-server/wiki/Deploying-PowerAuth-Server#enabling-powerauth-20-server-security), you need to configure credentials for the PowerAuth 2.0 Admin so that it can connect to the SOAP service:
 
 ```sh
 powerauth.service.security.clientToken=
