@@ -1,3 +1,8 @@
+---
+layout: page
+title: Deploying PowerAuth Admin
+---
+
 This chapter explains how to deploy PowerAuth 2.0 Admin.
 
 PowerAuth 2.0 Admin is a Java EE application (packaged as an executable WAR file) that you can use to work with the PowerAuth 2.0 Server services in a easy to use visual way. Also, PowerAuth 2.0 Admin project may serve as a simple example application for the Internet banking integrators, since in essence, it performs the very same tasks.

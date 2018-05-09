@@ -1,4 +1,9 @@
-PowerAuth 2.0 Admin supports optional authentication using the LDAP protocol. This option is disabled by default, but we recommend setting up LDAP based authentication at least for the production environment.
+---
+layout: page
+title: Setting Up LDAP Authentication
+---
+
+PowerAuth Admin supports optional authentication using the LDAP protocol. This option is disabled by default, but we recommend setting up LDAP based authentication at least for the production environment.
 
 ## Enabling LDAP Authentication
 
@@ -10,7 +15,7 @@ powerauth.admin.security.method=ldap
 
 ## Using Simple File-Based LDAP Directory (LDIF)
 
-You can use a simple file-based LDAP directory for PowerAuth 2.0 Admin authentication, in case your organization does not use LDAP or in case you would like to keep PowerAuth 2.0 Admin users completely separated from your other LDAP users. This mechanism uses Spring Security to start an [embedded LDAP Server](http://docs.spring.io/spring-security/site/docs/current/reference/htmlsingle/#using-an-embedded-test-server).
+You can use a simple file-based LDAP directory for PowerAuth 2.0 Admin authentication, in case your organization does not use LDAP or in case you would like to keep PowerAuth Admin users completely separated from your other LDAP users. This mechanism uses Spring Security to start an [embedded LDAP Server](http://docs.spring.io/spring-security/site/docs/current/reference/htmlsingle/#using-an-embedded-test-server).
 
 First, create an LDIF file `${LDIF_LOCATION}/admins.ldif` (replace `${LDIF_LOCATION}` with desired file location) with following content:
 
