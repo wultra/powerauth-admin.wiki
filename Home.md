@@ -7,7 +7,7 @@ PowerAuth Admin is a an web administration console for the [PowerAuth Server](ht
 
 ## Deployment Tutorials
 
-- [Deploying PowerAuth Admin](Deploying-PowerAuth-Admin.html)
+- [Deploying PowerAuth Admin](./Deploying-PowerAuth-Admin)
 
 ## License
 
