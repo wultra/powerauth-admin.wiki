@@ -11,7 +11,7 @@ PowerAuth 2.0 Admin is a Java EE application (packaged as an executable WAR file
 
 ## Downloading PowerAuth 2.0 Admin
 
-You can download the latest `powerauth-admin.war` at the [PowerAuth Admin releases page](https://github.com/lime-company/lime-security-powerauth/releases).
+You can download the latest `powerauth-admin.war` at the [PowerAuth Admin releases page](https://github.com/lime-company/powerauth-admin/releases).
 
 ## Configuring PowerAuth 2.0 Admin
 
