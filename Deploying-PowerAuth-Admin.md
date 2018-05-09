@@ -48,7 +48,7 @@ powerauth.service.ssl.acceptInvalidSslCertificate=true
 
 _(recommended)_ PowerAuth 2.0 Admin supports optional authentication using the LDAP protocol. This option is disabled by default, but we recommend setting up LDAP based authentication at least for the production environment. Read more about how to setup LDAP Authentication in a separate chapter.
 
-- [[Setting Up LDAP Authentication|Setting-Up-LDAP-Authentication]]
+- [Setting Up LDAP Authentication](Setting-Up-LDAP-Authentication.html)
 
 ## Deploying PowerAuth 2.0 Admin
 
