@@ -1,7 +1,8 @@
----
-layout: page
-title: Setting Up LDAP Authentication
----
+***
+**PowerAuth Admin documentation has been moved to: https://developers.wultra.com/docs/latest/powerauth-admin/Setting-Up-LDAP-Authentication**
+
+**Please use the new developer portal to access documentation.**
+***
 
 PowerAuth Admin supports optional authentication using the LDAP protocol. This option is disabled by default, but we recommend setting up LDAP based authentication at least for the production environment.
 

@@ -1,7 +1,8 @@
----
-layout: page
-title: PowerAuth Admin
----
+***
+**PowerAuth Admin documentation has been moved to: https://developers.wultra.com/docs/latest/powerauth-admin/**
+
+**Please use the new developer portal to access documentation.**
+***
 
 PowerAuth Admin is a an web administration console for the [PowerAuth Server](https://github.com/lime-company/powerauth-server). It allows an easy application setup, an activation management and integration configurations.
 

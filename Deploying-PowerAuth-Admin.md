@@ -1,7 +1,8 @@
----
-layout: page
-title: Deploying PowerAuth Admin
----
+***
+**PowerAuth Admin documentation has been moved to: https://developers.wultra.com/docs/latest/powerauth-admin/Deploying-PowerAuth-Admin**
+
+**Please use the new developer portal to access documentation.**
+***
 
 This chapter explains how to deploy PowerAuth 2.0 Admin.
 
