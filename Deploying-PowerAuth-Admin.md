@@ -1,5 +1,5 @@
 ***
-**PowerAuth Admin documentation has been moved to: https://developers.wultra.com/docs/latest/powerauth-admin/Deploying-PowerAuth-Admin**
+**PowerAuth Admin documentation has been moved to: https://developers.wultra.com/docs/current/powerauth-admin/Deploying-PowerAuth-Admin**
 
 **Please use the new developer portal to access documentation.**
 ***

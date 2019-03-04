@@ -1,5 +1,5 @@
 ***
-**PowerAuth Admin documentation has been moved to: https://developers.wultra.com/docs/latest/powerauth-admin/Setting-Up-LDAP-Authentication**
+**PowerAuth Admin documentation has been moved to: https://developers.wultra.com/docs/current/powerauth-admin/Setting-Up-LDAP-Authentication**
 
 **Please use the new developer portal to access documentation.**
 ***
